@@ -1,0 +1,1 @@
+Para el año 2022, alcanzar un crecimiento en cuanto a la calidad de nuestros servicios y extensión de nuestras instalaciones, logrando también el reconocimiento de otros municipios como una de las mejores bibliotecas públicas de la región.
