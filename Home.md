@@ -1,6 +1,6 @@
 Welcome to the proyecto_final_3ro wiki!
 
-#Gestor de Biblioteca
+#Gestor de Biblioteca#
 ##"Biblioteca Pública Municipal Roberto Osorio"
 
 ###Índice
