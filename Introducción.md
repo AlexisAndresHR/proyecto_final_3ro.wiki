@@ -1,0 +1,3 @@
+El presente documento contiene detalles acerca de la empresa “Biblioteca Pública Municipal Roberto Osorio”, como parte inicial de la realización de un proyecto de mejora basado en sistemas informáticos. 
+Dentro del mismo se menciona información centrada en el funcionamiento cotidiano del negocio, procesos, problemas a los que se enfrenta, datos propios del lugar, entre otros, así como también se explica la organización interna de la empresa, mencionando sus áreas de trabajo, cargos o puestos y normas.
+Es importante mencionar que se trabajó en conjunto con la empresa interesada para establecer su misión y visión, así también para el diseño de un logo que los identifique del resto de negocios del mismo giro.
