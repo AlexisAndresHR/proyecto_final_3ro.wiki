@@ -1,0 +1,1 @@
+Proporcionar a los usuarios del municipio y foráneos acceso a información de diversas categorías, mediante fuentes bibliográficas confiables y de calidad, apoyándonos también en otros materiales didácticos para una mejor adquisición de conocimiento por parte de los usuarios.
