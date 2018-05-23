@@ -1,9 +1,9 @@
 Welcome to the proyecto_final_3ro wiki!
 
-#Gestor de Biblioteca#
-##"Biblioteca Pública Municipal Roberto Osorio"
+# Gestor de Biblioteca
+## "Biblioteca Pública Municipal Roberto Osorio"
 
-###Índice
+### Índice
 + Código de ética y conducta
 + Introducción
 + Antecedentes
