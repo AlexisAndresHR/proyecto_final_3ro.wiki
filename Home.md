@@ -11,7 +11,10 @@ Welcome to the proyecto_final_3ro wiki!
 + Atribuciones
 + Misión
 + Visión
++ Objetivo de la empresa
++ Políticas de calidad
 + Estructura Orgánica
 + Organigrama
 + Descripción de funciones
 + Glosario
++ Anexo: Políticas de recursos informáticos
