@@ -1,0 +1,1 @@
+Ofrecer un servicio de acceso a información global de calidad, fomentando en las personas el buen hábito de la lectura, para el enriquecimiento de su aprendizaje. Asimismo facilitar el acceso a la información y recursos didácticos a todos los interesados en adquirir nuevos conocimientos y desarrollar su creatividad, todo para contribuir a la formación integral de los usuarios.
