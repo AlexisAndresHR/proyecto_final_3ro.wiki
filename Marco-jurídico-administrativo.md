@@ -1,1 +1,2 @@
-...
+La biblioteca municipal  “Roberto Osorio” es un establecimiento público que está bajo el mando de la Presidencia Municipal de Santiago Tulantepec, formando parte de los servicios que el gobierno de dicho municipio ofrece a la comunidad.
+Por tales motivos la biblioteca no declara impuestos directamente ante la Secretaria de Hacienda y Crédito Público, de esto se encarga la administración de la presidencia.
