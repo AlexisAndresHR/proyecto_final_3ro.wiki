@@ -15,6 +15,6 @@ Esta sección es aplicable a todos los administradores y usuarios que en algún 
 •	Eliminación de virus si fue detectado.
 ### Sobre el mantenimiento y buen uso de la infraestructura
 9.    Los equipos de toda la biblioteca deberán estar conectados a un regulador de corriente, como medida de prevención de descargas eléctricas, con el fin de resguardar la información en ellos contenida. 
-10.     Si se presentara una suspensión de servicio eléctrico se deben guardar las modificaciones realizadas en el sistema de la computadora principal (administrador).
+10.   Si se presentara una suspensión de servicio eléctrico se deben guardar las modificaciones realizadas en el sistema de la computadora principal (administrador).
 11.    Periódicamente, por espacio de 6 meses, se realizará una limpieza física a los equipos de cómputo por parte del personal de sistemas.
 12.    Toda actividad elaborada por el equipo de sistemas deberá estar documentada para darle seguimiento y que sirva como evidencia en los procesos de gestión de la biblioteca.
